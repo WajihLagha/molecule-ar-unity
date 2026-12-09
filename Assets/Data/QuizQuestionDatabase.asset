@@ -1,0 +1,735 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-9045424067980880118
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5809b4bf44926864c8465b08278fee18, type: 3}
+  m_Name: Q_H08
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  id: H08
+  difficulty: 2
+  questionText: "What is the approximate molar mass of carbon dioxide (CO\u2082)? (C \u2248 12 g/mol, O \u2248 16 g/mol)"
+  options:
+  - 28 g/mol
+  - 32 g/mol
+  - 44 g/mol
+  - 48 g/mol
+  correctAnswerIndex: 2
+  explanation: "Molar mass of CO\u2082 = 12 + (2 \xD7 16) = 44 g/mol."
+  moleculeIllustration: {fileID: 0}
+--- !u!114 &-8674349107572940198
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5809b4bf44926864c8465b08278fee18, type: 3}
+  m_Name: Q_E04
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  id: E04
+  difficulty: 0
+  questionText: "How many hydrogen atoms are in one molecule of methane (CH\u2084)?"
+  options:
+  - 1
+  - 2
+  - 3
+  - 4
+  correctAnswerIndex: 3
+  explanation: "The subscript 4 in CH\u2084 indicates four hydrogen atoms bonded to one carbon atom."
+  moleculeIllustration: {fileID: 0}
+--- !u!114 &-8458437658919883648
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5809b4bf44926864c8465b08278fee18, type: 3}
+  m_Name: Q_H10
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  id: H10
+  difficulty: 2
+  questionText: "Which two functional groups are present in gamma-hydroxybutyric acid (GHB, C\u2084H\u2088O\u2083)?"
+  options:
+  - Amine and ketone
+  - Hydroxyl (-OH) and carboxylic acid (-COOH)
+  - Aldehyde and ester
+  - Alkyne and ether
+  correctAnswerIndex: 1
+  explanation: GHB is a hydroxy carboxylic acid containing a hydroxyl (-OH) group and a carboxylic acid (-COOH) group.
+  moleculeIllustration: {fileID: 0}
+--- !u!114 &-7830956451216503196
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5809b4bf44926864c8465b08278fee18, type: 3}
+  m_Name: Q_E01
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  id: E01
+  difficulty: 0
+  questionText: What is the chemical formula of water?
+  options:
+  - "H\u2082O"
+  - "CO\u2082"
+  - "CH\u2084"
+  - "O\u2082"
+  correctAnswerIndex: 0
+  explanation: "Each water molecule consists of two hydrogen atoms bonded to one oxygen atom (H\u2082O)."
+  moleculeIllustration: {fileID: 0}
+--- !u!114 &-6595983098097408837
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5809b4bf44926864c8465b08278fee18, type: 3}
+  m_Name: Q_E05
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  id: E05
+  difficulty: 0
+  questionText: "Which three elements make up GHB (C\u2084H\u2088O\u2083)?"
+  options:
+  - Carbon, Hydrogen, and Nitrogen
+  - Carbon, Hydrogen, and Oxygen
+  - Carbon, Oxygen, and Sulfur
+  - Hydrogen, Oxygen, and Chlorine
+  correctAnswerIndex: 1
+  explanation: "The formula C\u2084H\u2088O\u2083 shows that GHB contains carbon (C), hydrogen (H), and oxygen (O) atoms."
+  moleculeIllustration: {fileID: 0}
+--- !u!114 &-5976826909885940950
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5809b4bf44926864c8465b08278fee18, type: 3}
+  m_Name: Q_M10
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  id: M10
+  difficulty: 1
+  questionText: "How many covalent bonds does carbon form in methane (CH\u2084)?"
+  options:
+  - 2
+  - 3
+  - 4
+  - 6
+  correctAnswerIndex: 2
+  explanation: "Carbon has four valence electrons and forms four single covalent bonds with hydrogen in CH\u2084."
+  moleculeIllustration: {fileID: 0}
+--- !u!114 &-3715477324692346143
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5809b4bf44926864c8465b08278fee18, type: 3}
+  m_Name: Q_H11
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  id: H11
+  difficulty: 2
+  questionText: "What is the approximate molar mass of GHB (C\u2084H\u2088O\u2083)? (C \u2248 12, H \u2248 1, O \u2248 16 g/mol)"
+  options:
+  - 88 g/mol
+  - 96 g/mol
+  - 104 g/mol
+  - 116 g/mol
+  correctAnswerIndex: 2
+  explanation: "Molar mass of C\u2084H\u2088O\u2083 = (4 \xD7 12) + (8 \xD7 1) + (3 \xD7 16) = 48 + 8 + 48 = 104 g/mol."
+  moleculeIllustration: {fileID: 0}
+--- !u!114 &-2822588590113438915
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5809b4bf44926864c8465b08278fee18, type: 3}
+  m_Name: Q_H15
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  id: H15
+  difficulty: 2
+  questionText: Which of the four studied molecules has the highest molar mass?
+  options:
+  - "Water (H\u2082O)"
+  - "Methane (CH\u2084)"
+  - "Carbon dioxide (CO\u2082)"
+  - "GHB (C\u2084H\u2088O\u2083)"
+  correctAnswerIndex: 3
+  explanation: "GHB (~104 g/mol) is heavier than CO\u2082 (~44 g/mol), H\u2082O (~18 g/mol), and CH\u2084 (~16 g/mol)."
+  moleculeIllustration: {fileID: 0}
+--- !u!114 &-2753911776273352146
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5809b4bf44926864c8465b08278fee18, type: 3}
+  m_Name: Q_M08
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  id: M08
+  difficulty: 1
+  questionText: "How many total atoms are in one molecule of GHB (C\u2084H\u2088O\u2083)?"
+  options:
+  - 12
+  - 15
+  - 16
+  - 18
+  correctAnswerIndex: 1
+  explanation: "Adding the subscripts in C\u2084H\u2088O\u2083 gives 4 + 8 + 3 = 15 atoms."
+  moleculeIllustration: {fileID: 0}
+--- !u!114 &-2306533454755256112
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5809b4bf44926864c8465b08278fee18, type: 3}
+  m_Name: Q_M04
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  id: M04
+  difficulty: 1
+  questionText: "Why does a water (H\u2082O) molecule have a bent shape instead of a linear shape?"
+  options:
+  - Hydrogen atoms repel each other strongly
+  - Oxygen has two lone pairs of electrons
+  - Water contains double bonds
+  - Carbon is at the center
+  correctAnswerIndex: 1
+  explanation: "The two non-bonding (lone) electron pairs on oxygen push the two O\u2013H bonds closer together (~104.5\xB0)."
+  moleculeIllustration: {fileID: 0}
+--- !u!114 &-1119828507111618928
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5809b4bf44926864c8465b08278fee18, type: 3}
+  m_Name: Q_M07
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  id: M07
+  difficulty: 1
+  questionText: Which of these four molecules is polar?
+  options:
+  - "Carbon dioxide (CO\u2082)"
+  - "Methane (CH\u2084)"
+  - "Water (H\u2082O)"
+  - None of them
+  correctAnswerIndex: 2
+  explanation: "Water's bent geometry and polar O\u2013H bonds create an uneven charge distribution, making it a polar molecule."
+  moleculeIllustration: {fileID: 0}
+--- !u!114 &-1106833542383178812
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5809b4bf44926864c8465b08278fee18, type: 3}
+  m_Name: Q_H02
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  id: H02
+  difficulty: 2
+  questionText: "What is the approximate H\u2013C\u2013H bond angle in methane (CH\u2084)?"
+  options:
+  - "104.5\xB0"
+  - "109.5\xB0"
+  - "120\xB0"
+  - "180\xB0"
+  correctAnswerIndex: 1
+  explanation: "A symmetric tetrahedral molecule has bond angles of 109.5\xB0."
+  moleculeIllustration: {fileID: 0}
+--- !u!114 &-1050364488675402695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5809b4bf44926864c8465b08278fee18, type: 3}
+  m_Name: Q_H03
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  id: H03
+  difficulty: 2
+  questionText: "What is the hybridization of the central carbon atom in CO\u2082?"
+  options:
+  - sp
+  - "sp\xB2"
+  - "sp\xB3"
+  - "sp\xB3d"
+  correctAnswerIndex: 0
+  explanation: "Carbon in CO\u2082 has two regions of electron density (two double bonds), corresponding to sp hybridization."
+  moleculeIllustration: {fileID: 0}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5229588ad763b21459acdc04af6ebc90, type: 3}
+  m_Name: QuizQuestionDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestionDatabase
+  questions:
+  - {fileID: -7830956451216503196}
+  - {fileID: 2020937701030986119}
+  - {fileID: 6681618412689921254}
+  - {fileID: -8674349107572940198}
+  - {fileID: -6595983098097408837}
+  - {fileID: 8572323751992405517}
+  - {fileID: 6233839882305546957}
+  - {fileID: 4711697098348762006}
+  - {fileID: -2306533454755256112}
+  - {fileID: 7634513121100522372}
+  - {fileID: 2920168807005454285}
+  - {fileID: -1119828507111618928}
+  - {fileID: -2753911776273352146}
+  - {fileID: 9199800122046816339}
+  - {fileID: -5976826909885940950}
+  - {fileID: 1740614859541868627}
+  - {fileID: -1106833542383178812}
+  - {fileID: -1050364488675402695}
+  - {fileID: 4908117453480511137}
+  - {fileID: 5199193208577450185}
+  - {fileID: 7217940255565312665}
+  - {fileID: 5637287124164395589}
+  - {fileID: -9045424067980880118}
+  - {fileID: 74884447555741628}
+  - {fileID: -8458437658919883648}
+  - {fileID: -3715477324692346143}
+  - {fileID: 39364951489105491}
+  - {fileID: 8830763718351909798}
+  - {fileID: 7268803932689208153}
+  - {fileID: -2822588590113438915}
+--- !u!114 &39364951489105491
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5809b4bf44926864c8465b08278fee18, type: 3}
+  m_Name: Q_H12
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  id: H12
+  difficulty: 2
+  questionText: "In GHB (C\u2084H\u2088O\u2083), what is the ratio of carbon to oxygen atoms?"
+  options:
+  - '1 : 1'
+  - '2 : 1'
+  - '4 : 3'
+  - '3 : 4'
+  correctAnswerIndex: 2
+  explanation: "C\u2084H\u2088O\u2083 contains 4 carbon atoms and 3 oxygen atoms, a 4 : 3 ratio."
+  moleculeIllustration: {fileID: 0}
+--- !u!114 &74884447555741628
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5809b4bf44926864c8465b08278fee18, type: 3}
+  m_Name: Q_H09
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  id: H09
+  difficulty: 2
+  questionText: "What is the approximate molar mass of methane (CH\u2084)? (C \u2248 12 g/mol, H \u2248 1 g/mol)"
+  options:
+  - 13 g/mol
+  - 16 g/mol
+  - 18 g/mol
+  - 24 g/mol
+  correctAnswerIndex: 1
+  explanation: "Molar mass of CH\u2084 = 12 + (4 \xD7 1) = 16 g/mol."
+  moleculeIllustration: {fileID: 0}
+--- !u!114 &1740614859541868627
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5809b4bf44926864c8465b08278fee18, type: 3}
+  m_Name: Q_H01
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  id: H01
+  difficulty: 2
+  questionText: "What is the approximate H\u2013O\u2013H bond angle in a water molecule?"
+  options:
+  - "90\xB0"
+  - "104.5\xB0"
+  - "120\xB0"
+  - "180\xB0"
+  correctAnswerIndex: 1
+  explanation: "Lone-pair repulsion compresses the ideal tetrahedral angle from 109.5\xB0 down to about 104.5\xB0."
+  moleculeIllustration: {fileID: 0}
+--- !u!114 &2020937701030986119
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5809b4bf44926864c8465b08278fee18, type: 3}
+  m_Name: Q_E02
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  id: E02
+  difficulty: 0
+  questionText: "Which gas has the chemical formula CO\u2082?"
+  options:
+  - Methane
+  - Oxygen
+  - Carbon dioxide
+  - Nitrogen
+  correctAnswerIndex: 2
+  explanation: "CO\u2082 stands for carbon dioxide, a molecule made of one carbon atom and two oxygen atoms."
+  moleculeIllustration: {fileID: 0}
+--- !u!114 &2920168807005454285
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5809b4bf44926864c8465b08278fee18, type: 3}
+  m_Name: Q_M06
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  id: M06
+  difficulty: 1
+  questionText: "What type of bonds hold the carbon and oxygen atoms together in CO\u2082?"
+  options:
+  - Ionic bonds
+  - Single covalent bonds
+  - Double covalent bonds
+  - Metallic bonds
+  correctAnswerIndex: 2
+  explanation: In O=C=O, the central carbon atom shares two pairs of electrons with each oxygen atom (double covalent bonds).
+  moleculeIllustration: {fileID: 0}
+--- !u!114 &4711697098348762006
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5809b4bf44926864c8465b08278fee18, type: 3}
+  m_Name: Q_M03
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  id: M03
+  difficulty: 1
+  questionText: "What is the molecular geometry of methane (CH\u2084)?"
+  options:
+  - Linear
+  - Bent
+  - Tetrahedral
+  - Octahedral
+  correctAnswerIndex: 2
+  explanation: "The four C\u2013H single bonds in methane arrange symmetrically at 109.5\xB0 angles in a tetrahedral shape."
+  moleculeIllustration: {fileID: 0}
+--- !u!114 &4908117453480511137
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5809b4bf44926864c8465b08278fee18, type: 3}
+  m_Name: Q_H04
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  id: H04
+  difficulty: 2
+  questionText: "What is the hybridization of the carbon atom in methane (CH\u2084)?"
+  options:
+  - sp
+  - "sp\xB2"
+  - "sp\xB3"
+  - "dsp\xB2"
+  correctAnswerIndex: 2
+  explanation: "Carbon in CH\u2084 forms four single sigma bonds, corresponding to sp\xB3 hybridization."
+  moleculeIllustration: {fileID: 0}
+--- !u!114 &5199193208577450185
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5809b4bf44926864c8465b08278fee18, type: 3}
+  m_Name: Q_H05
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  id: H05
+  difficulty: 2
+  questionText: "Why is carbon dioxide (CO\u2082) nonpolar overall despite having polar C=O bonds?"
+  options:
+  - Carbon and oxygen have identical electronegativity
+  - Its linear symmetry causes the two bond dipoles to cancel
+  - It has no valence electrons
+  - It forms ionic lattices
+  correctAnswerIndex: 1
+  explanation: "The two equal C=O bond dipoles point in opposite directions (180\xB0), canceling each other out."
+  moleculeIllustration: {fileID: 0}
+--- !u!114 &5637287124164395589
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5809b4bf44926864c8465b08278fee18, type: 3}
+  m_Name: Q_H07
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  id: H07
+  difficulty: 2
+  questionText: "What is the approximate molar mass of water (H\u2082O)? (H \u2248 1 g/mol, O \u2248 16 g/mol)"
+  options:
+  - 16 g/mol
+  - 17 g/mol
+  - 18 g/mol
+  - 20 g/mol
+  correctAnswerIndex: 2
+  explanation: "Molar mass of H\u2082O = (2 \xD7 1) + 16 = 18 g/mol."
+  moleculeIllustration: {fileID: 0}
+--- !u!114 &6233839882305546957
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5809b4bf44926864c8465b08278fee18, type: 3}
+  m_Name: Q_M02
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  id: M02
+  difficulty: 1
+  questionText: "What is the molecular geometry of carbon dioxide (CO\u2082)?"
+  options:
+  - Bent
+  - Tetrahedral
+  - Linear
+  - Trigonal planar
+  correctAnswerIndex: 2
+  explanation: "CO\u2082 has two double bonds on opposite sides of the central carbon atom, giving it a linear shape (180\xB0)."
+  moleculeIllustration: {fileID: 0}
+--- !u!114 &6681618412689921254
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5809b4bf44926864c8465b08278fee18, type: 3}
+  m_Name: Q_E03
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  id: E03
+  difficulty: 0
+  questionText: Which molecule is the main component of natural gas?
+  options:
+  - "Water (H\u2082O)"
+  - "Methane (CH\u2084)"
+  - "Carbon dioxide (CO\u2082)"
+  - "GHB (C\u2084H\u2088O\u2083)"
+  correctAnswerIndex: 1
+  explanation: "Methane (CH\u2084) is the simplest hydrocarbon and the primary component of natural gas."
+  moleculeIllustration: {fileID: 0}
+--- !u!114 &7217940255565312665
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5809b4bf44926864c8465b08278fee18, type: 3}
+  m_Name: Q_H06
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  id: H06
+  difficulty: 2
+  questionText: Which intermolecular force gives water its unusually high boiling point for its molar mass?
+  options:
+  - London dispersion forces only
+  - Hydrogen bonding
+  - Metallic bonding
+  - Ionic attraction
+  correctAnswerIndex: 1
+  explanation: Strong hydrogen bonds form between the partially positive H and lone pairs on O of neighboring water molecules.
+  moleculeIllustration: {fileID: 0}
+--- !u!114 &7268803932689208153
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5809b4bf44926864c8465b08278fee18, type: 3}
+  m_Name: Q_H14
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  id: H14
+  difficulty: 2
+  questionText: "Complete combustion of methane (CH\u2084) in excess oxygen produces which two molecules?"
+  options:
+  - "CO\u2082 and H\u2082O"
+  - "CO and H\u2082"
+  - "C and H\u2082O"
+  - "CO\u2082 and O\u2083"
+  correctAnswerIndex: 0
+  explanation: "CH\u2084 + 2 O\u2082 \u2192 CO\u2082 + 2 H\u2082O is the balanced equation for complete combustion of methane."
+  moleculeIllustration: {fileID: 0}
+--- !u!114 &7634513121100522372
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5809b4bf44926864c8465b08278fee18, type: 3}
+  m_Name: Q_M05
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  id: M05
+  difficulty: 1
+  questionText: "How many carbon atoms are present in one molecule of GHB (C\u2084H\u2088O\u2083)?"
+  options:
+  - 2
+  - 3
+  - 4
+  - 8
+  correctAnswerIndex: 2
+  explanation: "In C\u2084H\u2088O\u2083, the subscript after C indicates 4 carbon atoms."
+  moleculeIllustration: {fileID: 0}
+--- !u!114 &8572323751992405517
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5809b4bf44926864c8465b08278fee18, type: 3}
+  m_Name: Q_M01
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  id: M01
+  difficulty: 1
+  questionText: "What is the total number of atoms in a single water (H\u2082O) molecule?"
+  options:
+  - 2
+  - 3
+  - 4
+  - 5
+  correctAnswerIndex: 1
+  explanation: Water has 2 hydrogen atoms and 1 oxygen atom, giving 3 atoms in total.
+  moleculeIllustration: {fileID: 0}
+--- !u!114 &8830763718351909798
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5809b4bf44926864c8465b08278fee18, type: 3}
+  m_Name: Q_H13
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  id: H13
+  difficulty: 2
+  questionText: "Which atom in methane (CH\u2084) has no lone pairs of electrons?"
+  options:
+  - Only carbon
+  - Only hydrogen
+  - Both carbon and hydrogen
+  - Neither carbon nor hydrogen
+  correctAnswerIndex: 2
+  explanation: "All valence electrons in CH\u2084 are involved in C\u2013H bonding; neither C nor H has lone pairs."
+  moleculeIllustration: {fileID: 0}
+--- !u!114 &9199800122046816339
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5809b4bf44926864c8465b08278fee18, type: 3}
+  m_Name: Q_M09
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  id: M09
+  difficulty: 1
+  questionText: In photosynthesis, plants primarily absorb which molecule from the air alongside water?
+  options:
+  - "Methane (CH\u2084)"
+  - "Carbon dioxide (CO\u2082)"
+  - "GHB (C\u2084H\u2088O\u2083)"
+  - "Hydrogen gas (H\u2082)"
+  correctAnswerIndex: 1
+  explanation: "Plants use carbon dioxide (CO\u2082) and water (H\u2082O) with light energy to produce glucose and oxygen."
+  moleculeIllustration: {fileID: 0}

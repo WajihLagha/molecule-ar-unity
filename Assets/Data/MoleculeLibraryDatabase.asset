@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-6629503585583885189
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e902e3a23bdca945b34d62d796a7c6f, type: 3}
+  m_Name: Molecule_water
+  m_EditorClassIdentifier: Assembly-CSharp::MoleculeEntry
+  id: water
+  moleculeName: Water
+  formula: "H\u2082O"
+  shortDescription: Two hydrogen atoms bonded to one oxygen atom; essential for life.
+  fullDescription: Water is a molecule made of two hydrogen atoms and one oxygen atom. It is essential for biological processes and covers most of Earth's surface.
+  composition: 2 Hydrogen + 1 Oxygen (3 atoms total)
+  importantProperties: "\u2022 Molecular geometry: Bent (~104.5\xB0)\n\u2022 Molar mass: ~18.02 g/mol\n\u2022 Polarity: Polar molecule\n\u2022 Bonding: Polar covalent O\u2013H bonds"
+  interestingFacts: "\u2022 Oxygen has two lone pairs of electrons that give water its bent shape.\n\u2022 Hydrogen bonding between water molecules gives water a relatively high boiling point (100 \xB0C at 1 atm)."
+  accentColor: {r: 0.1254902, g: 0.7254902, b: 0.68235296, a: 1}
+  illustrationSprite: {fileID: 0}
+--- !u!114 &-6313141740205978638
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e902e3a23bdca945b34d62d796a7c6f, type: 3}
+  m_Name: Molecule_methane
+  m_EditorClassIdentifier: Assembly-CSharp::MoleculeEntry
+  id: methane
+  moleculeName: Methane
+  formula: "CH\u2084"
+  shortDescription: The simplest hydrocarbon and main component of natural gas.
+  fullDescription: Methane is a simple hydrocarbon and a major component of natural gas. It is used as a fuel and is an important greenhouse gas in Earth's atmosphere.
+  composition: 1 Carbon + 4 Hydrogen (5 atoms total)
+  importantProperties: "\u2022 Molecular geometry: Tetrahedral (109.5\xB0)\n\u2022 Molar mass: ~16.04 g/mol\n\u2022 Polarity: Nonpolar\n\u2022 Bonding: Four single covalent C\u2013H bonds"
+  interestingFacts: "\u2022 Carbon in methane has sp\xB3 hybridization with no lone electron pairs.\n\u2022 Complete combustion of methane produces carbon dioxide (CO\u2082) and water (H\u2082O)."
+  accentColor: {r: 0.1254902, g: 0.7254902, b: 0.68235296, a: 1}
+  illustrationSprite: {fileID: 0}
+--- !u!114 &-4901262396115180565
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e902e3a23bdca945b34d62d796a7c6f, type: 3}
+  m_Name: Molecule_co2
+  m_EditorClassIdentifier: Assembly-CSharp::MoleculeEntry
+  id: co2
+  moleculeName: Carbon Dioxide
+  formula: "CO\u2082"
+  shortDescription: A colorless gas used by plants during photosynthesis.
+  fullDescription: Carbon dioxide is a colorless gas composed of one carbon atom double-bonded to two oxygen atoms. Plants use it during photosynthesis, and it is part of Earth's carbon cycle.
+  composition: 1 Carbon + 2 Oxygen (3 atoms total)
+  importantProperties: "\u2022 Molecular geometry: Linear (180\xB0)\n\u2022 Molar mass: ~44.01 g/mol\n\u2022 Polarity: Nonpolar overall\n\u2022 Bonding: Two C=O double covalent bonds"
+  interestingFacts: "\u2022 Although each C=O bond is polar, the symmetrical linear shape causes the bond dipoles to cancel.\n\u2022 Carbon in CO\u2082 has sp hybridization."
+  accentColor: {r: 0.09019608, g: 0.16862746, b: 0.3019608, a: 1}
+  illustrationSprite: {fileID: 0}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51a410ef98ee07c43b7b0fd03f485e7d, type: 3}
+  m_Name: MoleculeLibraryDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::MoleculeLibraryDatabase
+  molecules:
+  - {fileID: -6629503585583885189}
+  - {fileID: -4901262396115180565}
+  - {fileID: -6313141740205978638}
+  - {fileID: 1357947078317589419}
+--- !u!114 &1357947078317589419
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e902e3a23bdca945b34d62d796a7c6f, type: 3}
+  m_Name: Molecule_ghb
+  m_EditorClassIdentifier: Assembly-CSharp::MoleculeEntry
+  id: ghb
+  moleculeName: GHB
+  formula: "C\u2084H\u2088O\u2083"
+  shortDescription: Gamma-hydroxybutyric acid; a 4-carbon organic compound.
+  fullDescription: GHB (gamma-hydroxybutyric acid) is an organic chemical compound containing carbon, hydrogen, and oxygen atoms.
+  composition: 4 Carbon + 8 Hydrogen + 3 Oxygen (15 atoms total)
+  importantProperties: "\u2022 Chemical class: Hydroxy carboxylic acid\n\u2022 Functional groups: Hydroxyl (\u2013OH) and carboxylic acid (\u2013COOH)\n\u2022 Molar mass: ~104.10 g/mol"
+  interestingFacts: "\u2022 Contains a 4-carbon chain with a hydroxyl group at the gamma position relative to the carboxylic acid group.\n\u2022 Carbon-to-oxygen atomic ratio is 4 : 3."
+  accentColor: {r: 0.09019608, g: 0.16862746, b: 0.3019608, a: 1}
+  illustrationSprite: {fileID: 0}

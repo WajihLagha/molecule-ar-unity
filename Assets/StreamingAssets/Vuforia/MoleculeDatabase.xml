@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="ch4" size="10.000000 6.250000" />
+    <ImageTarget name="co2" size="10.000000 6.250000" />
+    <ImageTarget name="water" size="10.000000 6.250000" />
+  </Tracking>
+</QCARConfig>
